@@ -57,40 +57,40 @@ Data Cleaning & Preparation
 
 📊 Dashboard Analysis
 
-1. Executive Overview 
+**1. Executive Overview** 
 
 The business generated $298.6M in revenue, $104M in costs, and $195M in profit, a healthy 65.3% margin.
 The fleet covered 122M miles at 76.67% utilization. However, the most alarming metric was a 66.73% late delivery rate, meaning 2 out of every 3 deliveries arrive late. This single finding overshadows everything else.
 
-3. Customer & Load Performance 
+**2. Customer & Load Performance** 
 
 First Group is the top customer at $9.1M.
 Automotive freight leads all categories at $55M.
 Dry Van and Refrigerated loads are split almost equally at 50/50.
 Top customers operate on 150–180 day credit terms, a significant cash flow risk the business needs to address.
 
-4. Driver's & Safety Incidents 
+**3. Driver's & Safety Incidents** 
 
 $2.65M in total claims and $1.60M in vehicle damage costs.
 David Miller leads damage at $102K across 7 incidents.
 Columbus – Portland is the most dangerous route with 10 incidents, nearly double any other route.
 Critically, 37.65% of all incidents are preventable.
 
-5. Fleet & Maintenance 
+**4. Fleet & Maintenance** 
 
 $5.73M in maintenance costs across 92 active trucks.
 Freightliner and Peterbilt are the most expensive makes to maintain.
 Los Angeles records the highest facility downtime at 3.7K hours.
 Preventive maintenance is the single highest cost category at $963K.
 
-6. Routes & Fuel 
+**5. Routes & Fuel** 
 
 Fuel cost $95.59M — 91.9% of all operating costs.
 Miami – Seattle is the longest route at 3,141 miles.
 Monthly fuel costs range from $7.33M to $8.23M.
 Columbus – Portland is both the highest-incident and highest-fuel-risk corridor in the network.
 
-Key Insights
+**Key Insights**
 
 1.Despite generating $298.6M in revenue and $195M in profit, 66.73% of deliveries were late, highlighting operational inefficiencies.
 
@@ -100,7 +100,7 @@ Key Insights
 
 4.Customer and route analysis helped identify areas affecting delivery efficiency and overall service quality.
 
-Project Summary
+**Project Summary**
 
 Conducted an end-to-end Logistics Performance & Profitability Analysis using Excel, Power Query, Power BI, and DAX. 
 Cleaned, transformed, and modeled logistics data to develop interactive dashboards and KPIs that evaluated revenue, profitability, fleet utilization, fuel consumption, maintenance costs, delivery performance, customer satisfaction, and safety incidents. 
